@@ -27,9 +27,9 @@ echo ✅ PostgreSQL found. Proceeding with setup...
 REM Set database credentials
 set DB_NAME=cargo1212
 set DB_USER=postgres
-set DB_PASSWORD=password
+set DB_PASSWORD=24he33la
 set DB_HOST=localhost
-set DB_PORT=5432
+set DB_PORT=5433
 
 echo.
 echo Database Configuration:

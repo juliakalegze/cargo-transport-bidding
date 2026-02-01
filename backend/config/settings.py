@@ -92,9 +92,9 @@ DATABASES = {
         "ENGINE": "django.db.backends.postgresql",
         "NAME": os.environ.get("DB_NAME", "cargo1212"),
         "USER": os.environ.get("DB_USER", "postgres"),
-        "PASSWORD": os.environ.get("DB_PASSWORD", "1234"),
+        "PASSWORD": os.environ.get("DB_PASSWORD", "24he33la"),
         "HOST": os.environ.get("DB_HOST", "localhost"),
-        "PORT": os.environ.get("DB_PORT", "5432"),
+        "PORT": os.environ.get("DB_PORT", "5433"),
         "OPTIONS": {
             "connect_timeout": 10,
         },
